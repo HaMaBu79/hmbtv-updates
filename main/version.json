@@ -1,9 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "3.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/HaMaBu79/hmbtv-updates/main/updateapk/HMBTIVI_V16.apk",
-  "updateNote": "Phiên bản V16_3.1.0 -  FIX CHỨC NĂNG GỌI KÊNH BẰNG GIỌNG NÓI
-                 - V15 LỖI KHI GỌI VIDEO TRÊN YOUTUBE TỪ NGOÀI GIAO ĐIỆN CHÍNH, NHƯNG LẠI BỊ ĐƯA VÀO APP HMBTIVI",
+  "versionCode": 17,
+  "versionName": "3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/HaMaBu79/hmbtv-updates/main/updateapk/HMB%20TIVI_V17.apk",
+  "updateNote": "Phiên bản V17_3.2.0 -  thêm chức năng bấm trở về (retun) trên remote 2 lần để thoát app",
   "forceUpdate": true,
-  "publishedAt": "2026-12-29T20:20:00+07:00"
+  "publishedAt": "2026-12-31T00:24:00+07:00"
 }
